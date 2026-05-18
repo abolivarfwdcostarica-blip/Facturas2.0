@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "invoice-processor-ai-496716",
+  "private_key_id": "489946d39db0d413e92d0b749c2df245434f0cca",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDQx7bt2MP/PrDQ\nC9zPRx04CcKDzF+4rvT6ZtdCdW4yPpSy75G9tLeDRtCrwnRdTmFz/im/RnYfVkG0\nTKdrYpeThTGCI9tHOS/HqYcSxCgor5+XBN9HtJ/cUcLDb0ApcszrsP/3dRvSDA4/\nD4GmgRCwex3QuPc3EuLT/VIHn8+AWpCxjewg8LglKFhiVGKGE0LEhTveJrotDt7+\nmWxA19r2+JPQJFVJ7frYjOk20ZyxheifButxj2c6vXwW+hi45+zrdARdvwgR+8e8\nZaFYVNzbeNBJ2TU2ZSlN/XjPToSw68p96F1TKug1IzUNgnBoFMcs/aDRobuevRg8\nkxNny94LAgMBAAECggEAAK+/br3JOzQiEbUQR1A1DOOfU56e6/ULUi13ZL0NHTYu\nd/4orQaEmfZoJkBv8ISa9m4uBfZ92fGHKsgbvtMmq3IDLSngBTZvbUkl7A5gEW4u\naKk38Lzrz6YnLUxW2iwJ93ZwCQjGDCVFALkU1I7VFrd47CBHk9NIkqjhFaxVWtcv\n3+pblNKZZCbHQOXjJo+RvSMGEc6zG/Oydn1+Gm2NRJs92WBywVyYCML3WYjXW0WI\nvWn8msYUkFbrVAcI5LTkRed/g1IgfmHYBPbBzKTtvGBFbaKUCpixcMxMpx2UvEwD\nt0dB0XxT1t9GgFFgECy9AkEHCD6WPjAh+1M0beLFZQKBgQDy4iaevpEkMD367mQJ\ny7UbYWbGkmoBKe9C/qaateradQNUA13Q1PRJNTo1WqzeWziOgxjJDuS3nZD0L+dP\nnmNyhyw5X8SH0h5OYCrSRiMUkz+YA/w2BqLHPrRdo5UwGXexV74QmNzFF+9Nr/nZ\ndwrBlQB/AyI4hL2KzCc8kQM4RQKBgQDcDhaGyOpP8laUe34/P7/NdAg8eb8ymHB9\nfCQBv5rNPQvfb8NkA7Tq1J8xL6qD/oZb8917K81UPPioCke+IB5W/vvdBrjKfAyD\nr6aZIyYLoed8GLbF9UWbF1Di2EpvdxUMU+7JxDq+fxIysD3kGRIejKkK6a3bRrGK\nhP0PKINqDwKBgHQMK+mzIcQJrMOFPZUUmK7BZgrAkBeIQsJey5mmC9VfDT0J8rxB\n04pa/Tna3jfLnAUzjBccn5k/lq+lZ7657cgd37p2EH/YnBRUjIE1c7Nz+3GVjd7+\nYq4SPrly3GhD8tVwF+b0Mp+VJQiYaSdHYoNFvxvwklwwyCNWEfU1UDWFAoGBAMqE\nhKLC4TF2W8wG4yceakyQzsupWBceR9iUmSaqybK8zeJyHyY6axP7Xg6MSad0ZP7X\nLiwfIba27jjoTSJiuMljnTPK7eIbzACddPtWZ7so47tHm14P3mFfUeeTGt3+f/Z6\ngDZcS5vpojvYCv2TPSO0XBZY/NHi+535ylNa+6ZtAoGAJhUTdCewvCpbjdJ6PMyL\nRMzROeM5+Tn/XJpG+Na+4JUlFpOJj3lDdY1jAswlNUQqCeTBXc9LKcGDJLDKvgU8\nL3wGizEkoq6ua+Mvmaiukse+u6RpZrCLL8dI8rCqCh2AVgeKy4GJL6DpK+CjMCP7\n/rapZqTl+3+xuIdcF0RTCfQ=\n-----END PRIVATE KEY-----\n",
+  "client_email": "drive-invoice-reader@invoice-processor-ai-496716.iam.gserviceaccount.com",
+  "client_id": "112887061738218240701",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/drive-invoice-reader%40invoice-processor-ai-496716.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

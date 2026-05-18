@@ -1,0 +1,56 @@
+========================================================================
+       FLUJO DE TRABAJO: SISTEMA DE PROCESAMIENTO DE FACTURAS AI
+========================================================================
+
+Este documento describe el funcionamiento técnico y el flujo de datos 
+del aplicativo de procesamiento de facturas multi-canal.
+
+1. FUENTES DE ENTRADA (INPUTS)
+------------------------------
+El sistema monitorea activamente dos fuentes principales de Google:
+   A. Google Drive: Una carpeta específica definida por DRIVE_FOLDER_ID.
+   B. Gmail: Correos no leídos que contienen archivos adjuntos (PDF o Imágenes).
+
+2. CAPA DE CONECTIVIDAD (MCP - Model Context Protocol)
+------------------------------------------------------
+Para desacoplar la lógica de las APIs de Google, el sistema utiliza 
+servidores MCP internos:
+   - gmailServer.js: Expone herramientas para listar correos y descargar adjuntos mediante OAuth2.
+   - driveServer.js: Expone herramientas para listar y descargar archivos de Drive mediante Cuenta de Servicio.
+   
+El backend (index.js) actúa como cliente MCP, conectándose a ambos servidores
+simultáneamente para ejecutar las tareas.
+
+3. PROCESO DE MONITOREO (ORQUESTACIÓN)
+--------------------------------------
+Cada 40 segundos, el servidor ejecuta un ciclo de procesamiento:
+   - Filtro de Tiempo: Solo se consideran archivos/correos recibidos
+     después del arranque del sistema (BOOT_TIME) para evitar duplicados.
+   - Descarga: Los archivos se bajan temporalmente a la carpeta /temp.
+
+4. EXTRACCIÓN CON INTELIGENCIA ARTIFICIAL
+-----------------------------------------
+Una vez descargado el archivo, el `aiService.js` envía el contenido 
+(en Base64) a Google Gemini (modelo gemini-flash-lite).
+Gemini realiza:
+   - OCR: Lee el texto de la imagen o PDF.
+   - Extracción Estructurada: Genera un objeto JSON con: proveedor, 
+     número de factura, fecha, subtotal, impuestos y total.
+
+5. ALMACENAMIENTO Y PERSISTENCIA
+--------------------------------
+Los datos extraídos se guardan en una base de datos MySQL a través de 
+Sequelize. 
+   - Se genera un ID único (Hash MD5) para cada factura de Gmail para 
+     garantizar que no se procesen dos veces.
+   - El estado se marca como 'PROCESSED' o 'ERROR'.
+
+6. VISUALIZACIÓN (FRONTEND)
+---------------------------
+El tablero en React (Vite) consulta el endpoint `/api/facturas` del 
+backend para mostrar en tiempo real todas las facturas procesadas, 
+sus montos y el nombre del archivo original.
+
+========================================================================
+Generado por: Antigravity AI - 2026
+========================================================================
